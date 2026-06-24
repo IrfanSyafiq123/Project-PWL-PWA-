@@ -4,7 +4,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
   plugins: [
-    react(),
+    react(),  
     VitePWA({
       registerType: 'autoUpdate',
       manifest: {
@@ -16,17 +16,17 @@ export default defineConfig({
         display: 'standalone',
         start_url: '/',
         icons: [
-          {
-            src: 'vite.svg',
-            sizes: '192x192',
-            type: 'image/svg+xml'
-          },
-          {
-            src: 'vite.svg',
-            sizes: '512x512',
-            type: 'image/svg+xml'
-          }
-        ]
+  {
+    src: '/icons/icon-react-1.png',
+    sizes: '192x192',
+    type: 'image/png'
+  },
+  {
+    src: '/icons/icon-react-2.png',
+    sizes: '512x512',
+    type: 'image/png'
+  }
+]
       }
     })
   ]
